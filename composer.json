@@ -1,0 +1,30 @@
+{
+    "name": "quillphp/key-auth",
+    "description": "API Key authentication middleware for the Quill PHP framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "quill",
+        "php",
+        "auth",
+        "apikey"
+    ],
+    "require": {
+        "php": "^8.3",
+        "quillphp/quill": "^0.0.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Quill\\KeyAuth\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Quill\\": "../../quill/src/",
+            "Quill\\KeyAuth\\Tests\\": "tests/"
+        }
+    }
+}
